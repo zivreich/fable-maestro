@@ -26,7 +26,13 @@ It also knows when **not** to delegate: tiny well-specified edits and pure Q&A s
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fable-maestro ~/.claude/skills/fable-maestro
+npx skills add zivreich/fable-maestro
+```
+
+Or clone directly:
+
+```bash
+git clone https://github.com/zivreich/fable-maestro ~/.claude/skills/fable-maestro
 ```
 
 That's it. The skill auto-triggers on substantive coding tasks in any session you drive with Fable (`/model fable`). No configuration, no dependencies.
